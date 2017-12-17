@@ -6,20 +6,20 @@ Add Abilities to Characters
 1. [[CompAbilityUser| CompAbilityUser]]
 2. [[AbilityUserAI| AbilityUserAI]]  
 
-Add Abilities to Weapons and Items
+Add Abilities to Equipment
 1. [[CompSlotLoadable| CompSlotLoadable]]
 2. [[CompDeflector| CompDeflector]]
-3. [[CompDelayedSpawer| CompDelayedSpawner]]
-4. [[CompExtraSounds| CompExtraSounds]]
-5. [[CompInstalledPart| CompInstalledPart]]
+3. [[CompInstalledPart| CompInstalledPart]]
 
 Add Animations and Sounds
 1. [[CompAnimated| CompAnimated]]
-2. [[CompLumbering| CompLumbering]]
-3. [[CompOverlays| CompOverlays]]
+2. [[CompOverlays| CompOverlays]]
+3. [[CompExtraSounds| CompExtraSounds]]
 4. [[CompOversizedWeapon| CompOversizedWeapon]]
 5. [[CompActivatableEffect| CompActivatableEffect]]
-6. [[CompToggleDef| CompToggleDef]]
+6. [[CompLumbering| CompLumbering]]
+7. [[CompDelayedSpawer| CompDelayedSpawner]]
+8. [[CompToggleDef| CompToggleDef]]
 
 Add Vehicles
 1. [[CompVehicle| CompVehicle]]
