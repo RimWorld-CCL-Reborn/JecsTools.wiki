@@ -14,15 +14,15 @@ Add Abilities to Weapons and Items
 5. [[CompInstalledPart| CompInstalledPart]]
 
 Add Animations and Sounds
-3. [[CompAnimated| CompAnimated]]
-9. [[CompLumbering| CompLumbering]]
-10. [[CompOverlays| CompOverlays]]
-11. [[CompOversizedWeapon| CompOversizedWeapon]]
-4. [[CompActivatableEffect| CompActivatableEffect]]
-13. [[CompToggleDef| CompToggleDef]]
+1. [[CompAnimated| CompAnimated]]
+2. [[CompLumbering| CompLumbering]]
+3. [[CompOverlays| CompOverlays]]
+4. [[CompOversizedWeapon| CompOversizedWeapon]]
+5. [[CompActivatableEffect| CompActivatableEffect]]
+6. [[CompToggleDef| CompToggleDef]]
 
 Add Vehicles
-14. [[CompVehicle| CompVehicle]]
+1. [[CompVehicle| CompVehicle]]
 
 Add Weapon / Armor / Health Effects
 1. [[HediffComp_DamageOverTime| HediffComp_DamageOverTime]]
