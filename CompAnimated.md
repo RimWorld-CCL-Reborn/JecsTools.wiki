@@ -1,4 +1,3 @@
-# CompAnimated
 ## Gist
 Makes animated sprites appear for Pawns (Characters, Animals, etc).
 
