@@ -5,7 +5,15 @@ Gives abilities, or UI buttons, to a character.
 ![](https://i.imgur.com/U1v2udU.gif)
 > Icon artwork is modified from http://www.game-icons.net/
 
-## Example C# Class and XML (Try using this!)
+## How-to Add Abilities
+To give a character abilities, you will need...
+1) C# class so the game knows who gets to have the abilities you've made
+2) XML Defs for the abilities
+3) XML Defs for any ability projectiles
+4) Textures for the buttons
+Optional: SoundDef for the cast sound, DamageDef for the damage received, etc.
+
+### C# Class
 Here is a short C# class that adds a single new ability to a character.
 ```csharp
     public class CompPsionicUserExample : AbilityUser.CompAbilityUser
@@ -82,61 +90,63 @@ Here is a short C# class that adds a single new ability to a character.
         }
     }
 ```
+### XML
+#### AbilityDef
 Here is a short XML that adds the ability to shoot a projectile.
 ```xml
 ...
-  <ThingDef ParentName="BaseBullet" Class="AbilityUser.ProjectileDef_Ability" Name="Cults_PPsionicBlast">
-   <defName>Cults_PPsionicBlast</defName>
-   <thingClass>AbilityUser.Projectile_Ability</thingClass>
-   <label>psionic blast</label>
-   <graphicData>
-		<texPath>UI/Icons/Commands/PsionicBlast</texPath>
-		<graphicClass>Graphic_Single</graphicClass>
-	</graphicData>
-   <projectile>
-		<flyOverhead>true</flyOverhead>
-		<damageDef>Cults_PsionicBlastDamage</damageDef>
-		<damageAmountBase>1</damageAmountBase>
-		<speed>9999</speed>
-   </projectile>
-   <HealFailChance>0.1</HealFailChance>
- </ThingDef>
-...
-```
-
-```xml
-...
-   <AbilityUser.AbilityDef ParentName="BaseAbility">
-    <defName>Cults_PsionicBlast</defName>
+   <AbilityUser.AbilityDef>
+    <defName>PsionicBlast</defName>
     <label>Psionic Blast</label>
     <uiIconPath>UI/Icons/Commands/PsionicBlast</uiIconPath>
-    <description>Pushes characters away by 8 tiles.</description>
-<!--    <thingClass>ThingWithComps</thingClass> -->
+    <description>Hits the character with a blast of psionic energy.</description>
     <MainVerb Class="AbilityUser.VerbProperties_Ability">
-        <verbClass>AbilityUser.Verb_UseAbility</verbClass>
-			<tooltipShowProjectileDamage>false</tooltipShowProjectileDamage>
-			<tooltipShowExtraDamages>false</tooltipShowExtraDamages>
-			<tooltipShowHediffsToApply>false</tooltipShowHediffsToApply>
-			<tooltipShowMentalStatesToApply>false</tooltipShowMentalStatesToApply>
+        <abilityDef>PsionicBlast</abilityDef>
+	<verbClass>AbilityUser.Verb_UseAbility</verbClass>
+	<tooltipShowProjectileDamage>true</tooltipShowProjectileDamage>
+	<tooltipShowExtraDamages>false</tooltipShowExtraDamages>
+	<tooltipShowHediffsToApply>false</tooltipShowHediffsToApply>
+	<tooltipShowMentalStatesToApply>false</tooltipShowMentalStatesToApply>
         <hasStandardCommand>true</hasStandardCommand>
-        <defaultProjectile>Cults_PPsionicBlast</defaultProjectile>
-		<abilityDef>Cults_PsionicBlast</abilityDef>
-		<isViolent>false</isViolent>
+        <defaultProjectile>PsionicBlastProjectile</defaultProjectile>
+	<isViolent>true</isViolent>
         <warmupTime>1</warmupTime>
         <SecondsToRecharge>180.0</SecondsToRecharge>
         <range>24</range>
         <burstShotCount>1</burstShotCount>
         <ticksBetweenBurstShots>2</ticksBetweenBurstShots>
-        <soundCast>Cults_PsionicCastSound</soundCast>
+        <soundCast>PsionicSound</soundCast>
         <muzzleFlashScale>20</muzzleFlashScale>
         <isPrimary>false</isPrimary>
-	    <targetParams>
-		  <canTargetPawns>true</canTargetPawns>
-		  <canTargetBuildings>false</canTargetBuildings>
-		  <canTargetItems>false</canTargetItems>
-		  <canTargetSelf>false</canTargetSelf>
-		</targetParams>
+	<targetParams>
+	  <canTargetPawns>true</canTargetPawns>
+	  <canTargetBuildings>false</canTargetBuildings>
+	  <canTargetItems>false</canTargetItems>
+	  <canTargetSelf>false</canTargetSelf>
+	</targetParams>
     </MainVerb>
   </AbilityUser.AbilityDef>
+...
+```
+#### Projectile ThingDef
+Here is the projectile that flies when our ability is cast.
+```xml
+...
+  <ThingDef ParentName="BaseBullet" Class="AbilityUser.ProjectileDef_Ability">
+   <defName>PsionicBlastProjectile</defName>
+   <thingClass>AbilityUser.Projectile_Ability</thingClass>
+   <label>psionic blast</label>
+   <graphicData>
+	<texPath>UI/Icons/Commands/PsionicBlast</texPath>
+	<graphicClass>Graphic_Single</graphicClass>
+   </graphicData>
+   <projectile>
+	<flyOverhead>true</flyOverhead>
+	<damageDef>PsionicBlastDamage</damageDef>
+	<damageAmountBase>15</damageAmountBase>
+	<speed>30</speed>
+   </projectile>
+   <HealFailChance>0.1</HealFailChance>
+ </ThingDef>
 ...
 ```
