@@ -2,7 +2,7 @@
 Gives abilities, or UI buttons, to a character.
 
 ## In Action
-![](https://i.imgur.com/U1v2udU.gifv)
+![](https://i.imgur.com/U1v2udU.gif)
 > Icon artwork is modified from http://www.game-icons.net/
 
 ## Example C# Class and XML (Try using this!)
