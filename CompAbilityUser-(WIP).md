@@ -75,10 +75,10 @@ using AbilityUser
             if (Pawn?.Spawned != true) return;
             if (Pawn?.story == null) return;
             firstTick = true;
+            this.Initialize();
             if (!gaveAbilities)
             {
                 gaveAbilities = true;
-                this.Initialize();
                 this.AddPawnAbility(CultsDefOf.Cults_PsionicBlast);   
             }
         }
