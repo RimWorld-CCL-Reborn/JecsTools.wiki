@@ -17,6 +17,7 @@ Optional: SoundDef for the cast sound, DamageDef for the damage received, etc.
 ### C# Class
 Here is a short C# class that adds a single new ability to a character.
 ```csharp
+using AbilityUser
     public class CompPsionicUserExample : AbilityUser.CompAbilityUser
     {
         //A simple check boolean to make sure we don't give abilities twice.
@@ -33,7 +34,7 @@ Here is a short C# class that adds a single new ability to a character.
             get
             {
                 if (Pawn?.health?.hediffSet == null) return false;
-                if (Pawn.health.hediffSet.HasHediff(CultsDefOf.Cults_PsionicBrain)) return true;
+                if (Pawn.health.hediffSet.HasHediff(ThingDef.Named("PsionicBrain"))) return true;
                 return false;
             }
         }
