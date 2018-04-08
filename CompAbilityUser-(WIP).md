@@ -139,7 +139,7 @@ Here is the projectile that flies when our ability is cast.
    <thingClass>AbilityUser.Projectile_Ability</thingClass>
    <label>psionic blast</label>
    <graphicData>
-	<texPath>UI/Icons/Commands/PsionicBlast</texPath>
+	<texPath>Projectiles/PsionicBlast</texPath>
 	<graphicClass>Graphic_Single</graphicClass>
    </graphicData>
    <projectile>
