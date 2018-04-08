@@ -148,7 +148,6 @@ Here is the projectile that flies when our ability is cast.
 	<damageAmountBase>15</damageAmountBase>
 	<speed>30</speed>
    </projectile>
-   <HealFailChance>0.1</HealFailChance>
  </ThingDef>
 ...
 ```
