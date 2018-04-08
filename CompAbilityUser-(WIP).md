@@ -11,6 +11,7 @@ To give a character abilities, you will need...
 2) XML Defs for the abilities
 3) XML Defs for any ability projectiles
 4) Textures for the buttons
+
 Optional: SoundDef for the cast sound, DamageDef for the damage received, etc.
 
 ### C# Class
