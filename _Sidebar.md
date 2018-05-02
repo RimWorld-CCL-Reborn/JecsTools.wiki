@@ -36,3 +36,4 @@ Misc
 1. [[PlaceWorker_OnTopOfWalls]]
 2. [[PlaceWorker_Outline| PlaceWorker_Outline]]
 3. [[TransformedPart| TransformedPart]]
+4. [[ApparelExtension | ApparelExtension]]
