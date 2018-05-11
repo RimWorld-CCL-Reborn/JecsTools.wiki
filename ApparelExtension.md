@@ -1,4 +1,4 @@
-"Apparel Extension" adds extra body part tags that are checked before a piece of apparel is determined to be unwearable. This is great for adding things such as glasses, monocles, earrings, and more.
+"Apparel Extension" adds extra body part tags that are checked before a piece of apparel is determined to be unwearable. So many types of apparel can be worn together at the same time. This is great for adding things such as glasses, monocles, earrings, and more without removing hats.
 
 For example, here is a ThingDef for a piece of "spectacles" apparel. This can now be worn alongside a hat, instead of taking up the hat's slot.
 
